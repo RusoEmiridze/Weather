@@ -1,0 +1,47 @@
+:root {
+    --bg-center: center center;
+    --bg-size: cover;
+}
+
+body {
+    background-position: var(--bg-center);
+    background-size: var(--bg-size);
+    background-repeat: no-repeat;
+    transition:
+        background-image 0.8s ease,
+        background-color 0.6s ease;
+}
+
+#bg-overlay {
+    transition:
+        background-color 0.6s ease,
+        opacity 0.6s ease;
+}
+
+.bg-white\/4 {
+    background-color: rgba(255, 255, 255, 0.04);
+}
+.bg-white\/3 {
+    background-color: rgba(255, 255, 255, 0.03);
+}
+.bg-white\/2 {
+    background-color: rgba(255, 255, 255, 0.02);
+}
+.bg-white\/5 {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.forecast-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px;
+    border-radius: 8px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
+}
+
+.forecast-item img {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+}
